@@ -19,6 +19,9 @@
 /storage/*.key
 /storage/pail
 /vendor
+/storage/logs/*
+/storage/framework/*
+/storage/app/*
 Homestead.json
 Homestead.yaml
 Thumbs.db
